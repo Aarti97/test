@@ -1,0 +1,1 @@
+The E-Commerce Order Management System is a web-based application developed using Spring Boot, Thymeleaf, JPA/Hibernate, and MySQL. The system is designed to manage customer orders efficiently by allowing administrators to create, update, view, and manage orders in a structured and user-friendly interface
